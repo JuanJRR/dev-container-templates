@@ -1,0 +1,67 @@
+# ============================
+# Editores / IDEs
+# ============================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# ============================
+# Sistema operativo
+# ============================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ============================
+# Variables de entorno / secretos
+# ============================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# ============================
+# Docker
+# ============================
+**/data/
+**/volumes/
+docker-compose.override.yml
+*.local.yml
+
+# ============================
+# Logs y temporales
+# ============================
+*.log
+tmp/
+*.tmp
+
+# ============================
+# Node (si alguna plantilla lo usa)
+# ============================
+node_modules/
+
+# ============================
+# Python (si alguna plantilla lo usa)
+# ============================
+__pycache__/
+*.pyc
+.venv/
+venv/
