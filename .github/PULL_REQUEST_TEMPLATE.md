@@ -6,7 +6,7 @@
 - [ ] Upgrade — actualización de versión/imagen base/runtime
 
 ## Issue relacionado
-Issues # <!-- número de issue -->
+Closes # <!-- número de issue -->
 
 ## Plantilla(s) afectada(s)
 <!-- ej. python-devcontainer, node-devcontainer -->
