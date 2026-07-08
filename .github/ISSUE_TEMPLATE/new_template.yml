@@ -1,0 +1,40 @@
+name: New Template
+description: Solicitar o proponer una nueva configuración de DevContainer
+title: "[New]: "
+labels: ["new-template"]
+body:
+  - type: input
+    id: stack
+    attributes:
+      label: Stack / Lenguaje / Servicio
+      placeholder: "ej. Go 1.22, PostgreSQL 16, Rust + Cargo"
+    validations:
+      required: true
+  - type: textarea
+    id: justification
+    attributes:
+      label: Justificación
+      description: ¿Por qué se necesita esta plantilla?
+    validations:
+      required: true
+  - type: textarea
+    id: base-image
+    attributes:
+      label: Imagen base propuesta
+      placeholder: "ej. mcr.microsoft.com/devcontainers/go:1.22"
+    validations:
+      required: false
+  - type: textarea
+    id: requirements
+    attributes:
+      label: Requisitos / extensiones / features necesarias
+      description: Extensiones VS Code, devcontainer features, herramientas CLI
+    validations:
+      required: false
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: Verifiqué que no existe ya una plantilla similar
+          required: true
