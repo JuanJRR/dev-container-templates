@@ -1,0 +1,13 @@
+# CODEOWNERS
+# Sintaxis: <patrón de ruta>  @usuario-o-equipo
+# Reglas más específicas abajo sobrescriben a las de arriba.
+
+# Owner por defecto de todo el repo
+*                                   @JuanJRR
+
+# Owners específicos por plantilla (ejemplo a futuro)
+# /templates/python-deep-learning/  @tu-usuario-github @equipo-ml
+# /templates/nodejs-base/           @tu-usuario-github @equipo-backend
+
+# Archivos de configuración críticos del repo
+/.github/                          @JuanJRR

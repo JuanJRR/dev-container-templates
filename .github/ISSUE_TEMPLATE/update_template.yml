@@ -1,0 +1,34 @@
+name: Update Template
+description: Modificar configuración de un DevContainer existente
+title: "[Update]: "
+labels: ["update-template"]
+body:
+  - type: input
+    id: template
+    attributes:
+      label: Plantilla afectada
+      placeholder: "ej. python-devcontainer"
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Configuración actual
+      description: Qué está configurado hoy
+    validations:
+      required: true
+  - type: textarea
+    id: desired
+    attributes:
+      label: Cambio propuesto
+    validations:
+      required: true
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Impacto
+      options:
+        - No breaking (retrocompatible)
+        - Breaking (requiere rebuild/migración)
+    validations:
+      required: true

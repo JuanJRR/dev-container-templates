@@ -1,0 +1,48 @@
+name: Upgrade Template
+description: Actualizar versión de imagen base, runtime o dependencia mayor
+title: "[Upgrade]: "
+labels: ["upgrade"]
+body:
+  - type: input
+    id: template
+    attributes:
+      label: Plantilla afectada
+      placeholder: "ej. python-devcontainer"
+    validations:
+      required: true
+  - type: input
+    id: from-version
+    attributes:
+      label: Versión actual
+      placeholder: "ej. Python 3.11 / debian:bookworm"
+    validations:
+      required: true
+  - type: input
+    id: to-version
+    attributes:
+      label: Versión destino
+      placeholder: "ej. Python 3.12 / debian:trixie"
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Motivo del upgrade
+      description: EOL de versión, seguridad, nueva feature, etc.
+    validations:
+      required: true
+  - type: textarea
+    id: breaking-changes
+    attributes:
+      label: Cambios breaking conocidos
+    validations:
+      required: false
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: Revisé el changelog de la nueva versión
+          required: true
+        - label: Probé que el contenedor levanta correctamente con la nueva versión
+          required: false

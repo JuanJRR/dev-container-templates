@@ -1,0 +1,73 @@
+<tipo>(<alcance>): <descripción corta en imperativo, máx 50 caracteres>
+
+# ────────────────────────────────────────────────────────────
+# CUERPO (opcional) — explica el "por qué", no el "qué".
+# El diff ya muestra qué cambió; aquí explica motivación,
+# contexto o decisiones de diseño. Envuelve a ~72 caracteres.
+# ────────────────────────────────────────────────────────────
+
+
+
+# ────────────────────────────────────────────────────────────
+# FOOTER (opcional) — referencias a issues, breaking changes.
+# Ejemplos:
+#   Refs: #123
+#   Closes: #123
+#   BREAKING CHANGE: describe qué se rompe y cómo migrar
+# ────────────────────────────────────────────────────────────
+
+
+
+# ════════════════════════════════════════════════════════════
+# GUÍA RÁPIDA — COMMITS SEMÁNTICOS (Conventional Commits)
+# ════════════════════════════════════════════════════════════
+#
+# Formato de la primera línea:
+#   <tipo>(<alcance opcional>): <descripción corta>
+#
+# TIPOS disponibles:
+#   feat      → nueva funcionalidad para el usuario
+#   fix       → corrección de un bug
+#   docs      → cambios solo en documentación
+#   style     → formato/espacios, sin cambio de lógica
+#   refactor  → cambio de código sin corregir bug ni agregar feature
+#   perf      → mejora de rendimiento
+#   test      → agregar o corregir tests
+#   build     → cambios en build o dependencias (npm, webpack...)
+#   ci        → cambios en configuración de CI/CD
+#   chore     → mantenimiento (no afecta código fuente ni tests)
+#   revert    → revertir un commit anterior
+#
+# ALCANCE (scope): parte del proyecto afectada, entre paréntesis.
+#   Ejemplos: (auth), (api), (cart), (ui)
+#   Es opcional, pero ayuda a filtrar el historial rápidamente.
+#
+# BREAKING CHANGE: si el cambio rompe compatibilidad, agrega "!"
+# después del tipo/alcance, y detalla en el footer:
+#   feat(api)!: eliminar endpoint /v1/login
+#
+# REGLAS:
+#   - Modo imperativo: "agregar", no "agregado" ni "agregando"
+#   - Sin punto final en la primera línea
+#   - Un commit = un cambio lógico (no mezclar feat + fix)
+#   - Máx 50 caracteres en la primera línea, 72 en el cuerpo
+#
+# EJEMPLOS COMPLETOS:
+#
+#   feat(auth): agregar inicio de sesión con Google
+#
+#   fix(api): corregir timeout en endpoint de usuarios
+#
+#   El endpoint /users no manejaba conexiones lentas,
+#   causando error 504 en producción bajo carga alta.
+#
+#   Refs: #142
+#
+# ────────────────────────────────────────────────────────────
+#
+#   feat(api)!: eliminar soporte para token legacy
+#
+#   BREAKING CHANGE: los clientes deben migrar a OAuth2
+#   antes de la versión 3.0.0
+#
+# ════════════════════════════════════════════════════════════
